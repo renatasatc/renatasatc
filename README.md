@@ -2,6 +2,22 @@
 
 Sou profissional de **Qualidade de Software (QA)** com experiência em testes manuais, APIs e suporte à automação, atuando em ambientes ágeis e colaborativos.
 
+
+### 🎯 Áreas de Atuação
+
+```
+- 🧪 Testes Funcionais (Web, Mobile e Sistemas Financeiros)
+- 🔌 Testes de API (REST) com validação de contratos, endpoints e payloads
+- 📋 BDD / Gherkin e escrita de cenários de teste
+- 🔄 Testes de Regressão e Integração
+- 🗄️ Validação de dados com SQL e análise de banco de dados
+- 📊 Análise de logs e monitoramento de aplicações (Datadog / New Relic)
+- 💳 Testes em sistemas financeiros (POS, TEF, conciliação e EDI)
+- 🧾 Levantamento de requisitos e análise de regras de negócio
+- 🚀 Apoio em homologação e implantação de sistemas
+- 🔁 Metodologias Ágeis (Scrum e Kanban)
+```
+
 ---
 
 ## 🧪 Testes de API
